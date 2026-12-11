@@ -1,7 +1,6 @@
 <img src="./assets/keylesspay.svg" width="276" alt="KeylessPay">
 
-> [!NOTE]
-> **Public launch planned for early 2027.**
+![Public launch · Early 2027](https://img.shields.io/badge/Public%20launch-Early%202027-6741BD?style=flat&labelColor=32264C) [![Website KeylessPay](https://img.shields.io/badge/Website-31465F?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQiIHJ5PSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMTgiLz48L3N2Zz4%3D)](https://keylesspay.io/en/) [![KeylessPay on X](https://img.shields.io/badge/%40KeylessPay-20252D?style=flat&logo=x&logoColor=white)](https://x.com/KeylessPay)
 
 **English** · [Русский](./README.ru.md) · [Українська](./README.uk.md)
 
@@ -15,15 +14,15 @@ KeylessPay gives merchants a checkout for crypto payments. Customers pay directl
 - **Hosted checkout via API.** Create invoices from your backend and send buyers to KeylessPay’s payment page.
 - **Your own checkout.** Show payment details in your own interface and keep buyers on your site. Your backend uses the KeylessPay API to manage the invoice and check its status.
 
-**What you’ll need.** Set up the KeylessPay wallet. If you integrate through the API, your backend creates invoices and checks whether they’ve been paid. [See the announced assets on the website](https://keylesspay.io/en/) or [follow launch updates on X](https://x.com/KeylessPay).
+**What you’ll need.** Set up the KeylessPay wallet. If you integrate through the API, your backend creates invoices and checks whether they’ve been paid.
 
 ## Where the funds go
 
 ### What is the store’s wallet?
 
-The KeylessPay wallet is available as a Chrome extension and as mobile apps. You set up the wallet on your device and keep the private keys and recovery phrase, which give you control of the funds.
+![Chrome extension](https://img.shields.io/badge/Chrome%20extension-31465F?style=flat&logo=googlechrome&logoColor=white) ![Mobile apps](https://img.shields.io/badge/Mobile%20apps-31465F?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjYuNSIgeT0iMi41IiB3aWR0aD0iMTEiIGhlaWdodD0iMTkiIHJ4PSIyIi8%2BPHBhdGggZD0iTTExIDE4aDIiLz48L3N2Zz4%3D)
 
-One wallet can provide many receiving addresses. Each invoice gets its own address from that wallet. The customer pays that address directly, and KeylessPay uses it to match the transfer to the right invoice.
+You set up the KeylessPay wallet on your device and keep the private keys and recovery phrase. Every invoice gets a separate address from that wallet, so KeylessPay can match the transfer to the right invoice.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/payment-flow-en-compact.svg">
@@ -47,5 +46,3 @@ One wallet can provide many receiving addresses. Each invoice gets its own addre
 ---
 
 We’re building infrastructure that automates crypto payments.
-
-[Website](https://keylesspay.io/en/) · [Follow KeylessPay on X](https://x.com/KeylessPay)
