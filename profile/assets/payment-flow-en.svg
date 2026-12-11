@@ -11,7 +11,7 @@
   </style>
   <text class="step" x="20" y="30" fill="var(--step)" font-size="14" font-weight="650">01</text>
   <text x="50" y="30" fill="var(--ink)" font-size="22" font-weight="700">Create the invoice</text>
-  <text x="20" y="57" fill="var(--muted)" font-size="16">Request an invoice and get a checkout link.</text>
+  <text x="20" y="57" fill="var(--muted)" font-size="16">Create an invoice and get the payment details.</text>
   <rect x="20" y="75" width="212" height="44" rx="9" fill="var(--panel)" stroke="var(--stroke)"/>
   <g transform="translate(30 87)" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="6" rx="1.5"/><rect x="2" y="11" width="16" height="6" rx="1.5"/><path d="M5 6h1m-1 8h1"/></g>
   <text x="56" y="102" fill="var(--ink)" font-size="18" font-weight="650">Store backend</text>

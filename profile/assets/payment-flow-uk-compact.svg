@@ -11,7 +11,7 @@
   </style>
   <text class="step" x="8" y="30" fill="var(--step)" font-size="14" font-weight="650">01</text>
   <text x="38" y="30" fill="var(--ink)" font-size="19" font-weight="700">Створення рахунку</text>
-  <text x="8" y="57" fill="var(--muted)" font-size="13.5">Сервер запитує рахунок і отримує посилання.</text>
+  <text x="8" y="57" fill="var(--muted)" font-size="13.5">Сервер створює рахунок і отримує реквізити.</text>
   <rect x="8" y="75" width="153" height="44" rx="9" fill="var(--panel)" stroke="var(--stroke)"/>
   <g transform="translate(18 87)" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="6" rx="1.5"/><rect x="2" y="11" width="16" height="6" rx="1.5"/><path d="M5 6h1m-1 8h1"/></g>
   <text x="44" y="95" fill="var(--ink)" font-size="14" font-weight="650">

@@ -14,7 +14,7 @@
 
 <h1 align="center">Crypto payments, straight to your wallet</h1>
 
-KeylessPay gives merchants a checkout for crypto payments. Customers pay directly to a wallet the merchant controls. KeylessPay tracks transactions on-chain and keeps the store informed as the payment progresses.
+KeylessPay helps you accept crypto payments directly from your customers into your own wallet. KeylessPay tracks each payment and reports its status. Your funds stay under your control. KeylessPay cannot freeze or move them.
 
 ## Three ways to accept payments
 
@@ -45,15 +45,19 @@ You set up the KeylessPay wallet on your device and keep the private keys and re
 
 **Integration documentation will be available with the public launch.**
 
-1. **Create an invoice on your backend.** Save the invoice ID with your order. Send the buyer to the hosted link or show the payment details in your own checkout.
-2. **Choose how to get payment status.** Either option works on its own:
-   - **Signed webhooks.** KeylessPay sends payment updates to your backend. Verify the signature, match the event to the invoice, deduplicate by event ID and ignore older updates.
-   - **Invoice status API.** Your backend requests the current invoice status from KeylessPay. You can also use the API alongside webhooks to check the latest state on demand.
+1. **Create an invoice on your server.** Save its ID with the order. Send the buyer to the KeylessPay payment page or show the payment details on your site.
+2. **Check if the invoice is paid.** Choose either option or use both:
+   - **Webhook.** KeylessPay sends an update to your server. Verify the signature, match the event to the invoice and process it only once. Ignore updates older than the last one you applied.
+   - **API.** Your server asks KeylessPay for the current invoice status.
 
 > [!IMPORTANT]
-> **Fulfil the order only after your backend verifies that the invoice is paid or overpaid.** A buyer returning from checkout, a detected transfer or an underpayment does not confirm an order is ready to fulfil.
+> **Only fulfil the order after your server confirms that the invoice is paid in full or overpaid.**
 
-**First test payment.** Create and pay an invoice in the test environment, then verify its final status using the option you chose. If you use webhooks, make your test receiver record one event and return an error after processing it. When KeylessPay retries delivery, check that the order is fulfilled only once.
+### First test payment
+
+1. Create and pay an invoice in the test environment.
+2. Check that your server sees the invoice as paid.
+3. If you use webhooks, check that receiving the same event twice fulfils the order only once.
 
 ---
 
