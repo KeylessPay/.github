@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="411" viewBox="0 0 360 411" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">The payment lifecycle</title>
+  <desc id="desc">The store requests an invoice from KeylessPay. The customer pays an address in the store wallet. KeylessPay tracks the payment on-chain. The store backend checks the status through the API or receives a signed webhook.</desc>
+  <style>
+    svg { --ink: #1f2328; --muted: #53606d; --stroke: #d0d7de; --line: #637285; --panel: #f6f8fa; --funds: #08705d; --event: #5944a3; --step: #365371; }
+    @media (prefers-color-scheme: dark) {
+      svg { --ink: #e6edf3; --muted: #a2adba; --stroke: #30363d; --line: #91a1b3; --panel: #151b23; --funds: #71e2bd; --event: #c4b5fd; --step: #a3bed9; }
+    }
+    text { font-family: system-ui, -apple-system, Segoe UI, sans-serif; }
+    .step { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+  </style>
+  <text class="step" x="8" y="30" fill="var(--step)" font-size="14" font-weight="650">01</text>
+  <text x="38" y="30" fill="var(--ink)" font-size="19" font-weight="700">Create the invoice</text>
+  <text x="8" y="57" fill="var(--muted)" font-size="13.5">Request an invoice and get a checkout link.</text>
+  <rect x="8" y="75" width="153" height="44" rx="9" fill="var(--panel)" stroke="var(--stroke)"/>
+  <g transform="translate(18 87)" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="6" rx="1.5"/><rect x="2" y="11" width="16" height="6" rx="1.5"/><path d="M5 6h1m-1 8h1"/></g>
+  <text x="44" y="102" fill="var(--ink)" font-size="14" font-weight="650">Store backend</text>
+  <rect x="199" y="75" width="153" height="44" rx="9" fill="var(--panel)" stroke="var(--stroke)"/>
+  <g transform="translate(209 87)" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2.5"/><circle cx="15" cy="15" r="2.5"/><path d="M5 7.5V11a4 4 0 0 0 4 4h3.5"/></g>
+  <text x="235" y="102" fill="var(--ink)" font-size="14" font-weight="650">KeylessPay</text>
+  <path d="M168 97H192" fill="none" stroke="var(--line)" stroke-width="1.7"/>
+  <path d="m186 93 6 4-6 4" fill="none" stroke="var(--line)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 134H352" stroke="var(--stroke)"/>
+  <text class="step" x="8" y="162" fill="var(--step)" font-size="14" font-weight="650">02</text>
+  <text x="38" y="162" fill="var(--ink)" font-size="19" font-weight="700">Send the payment</text>
+  <text x="8" y="189" fill="var(--muted)" font-size="13.5">Pay the invoice address on-chain.</text>
+  <rect x="8" y="207" width="153" height="44" rx="9" fill="var(--panel)" stroke="var(--stroke)"/>
+  <g transform="translate(18 219)" fill="none" stroke="var(--funds)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="6" r="3.1"/><path d="M3.5 17v-1.5A4.5 4.5 0 0 1 8 11h4a4.5 4.5 0 0 1 4.5 4.5V17"/></g>
+  <text x="44" y="234" fill="var(--ink)" font-size="14" font-weight="650">Customer</text>
+  <rect x="199" y="207" width="153" height="44" rx="9" fill="var(--panel)" stroke="var(--stroke)"/>
+  <g transform="translate(209 219)" fill="none" stroke="var(--funds)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8V5.5A1.5 1.5 0 0 0 15.5 4h-11A2.5 2.5 0 0 0 2 6.5v9A1.5 1.5 0 0 0 3.5 17h12a1.5 1.5 0 0 0 1.5-1.5V13m0-5h-4a2.5 2.5 0 0 0 0 5h4a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1Zm-4 2.5h1"/></g>
+  <text x="235" y="234" fill="var(--ink)" font-size="14" font-weight="650">Store wallet</text>
+  <path d="M168 229H192" fill="none" stroke="var(--funds)" stroke-width="1.7"/>
+  <path d="m186 225 6 4-6 4" fill="none" stroke="var(--funds)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 266H352" stroke="var(--stroke)"/>
+  <text class="step" x="8" y="294" fill="var(--step)" font-size="14" font-weight="650">03</text>
+  <text x="38" y="294" fill="var(--ink)" font-size="19" font-weight="700">Confirm the payment</text>
+  <text x="8" y="321" fill="var(--muted)" font-size="13">Query the API or receive a signed webhook.</text>
+  <rect x="8" y="339" width="106" height="44" rx="8" fill="var(--panel)" stroke="var(--stroke)"/>
+  <text x="61" y="366" text-anchor="middle" fill="var(--ink)" font-size="13" font-weight="650">Blockchain</text>
+  <rect x="127" y="339" width="106" height="44" rx="8" fill="var(--panel)" stroke="var(--stroke)"/>
+  <text x="180" y="366" text-anchor="middle" fill="var(--ink)" font-size="13" font-weight="650">KeylessPay</text>
+  <rect x="246" y="339" width="106" height="44" rx="8" fill="var(--panel)" stroke="var(--stroke)"/>
+  <text x="299" y="358" text-anchor="middle" fill="var(--ink)" font-size="13" font-weight="650"><tspan x="299">Store</tspan><tspan x="299" dy="15">backend</tspan></text>
+  <path d="M115.5 361H125.5" fill="none" stroke="var(--event)" stroke-width="1.7"/>
+  <path d="m121.5 358 4 3-4 3" fill="none" stroke="var(--event)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234.5 361H244.5" fill="none" stroke="var(--event)" stroke-width="1.7" stroke-dasharray="3 3"/>
+  <path d="m240.5 358 4 3-4 3" fill="none" stroke="var(--event)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
