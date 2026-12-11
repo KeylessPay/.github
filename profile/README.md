@@ -1,10 +1,18 @@
-<img src="./assets/keylesspay.svg" width="276" alt="KeylessPay">
+<p align="center">
+  <img src="./assets/keylesspay.svg" width="276" alt="KeylessPay">
+</p>
 
-![Public launch · Early 2027](https://img.shields.io/badge/Public%20launch-Early%202027-6741BD?style=flat&labelColor=32264C) [![Website KeylessPay](https://img.shields.io/badge/Website-31465F?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQiIHJ5PSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMTgiLz48L3N2Zz4%3D)](https://keylesspay.io/en/) [![KeylessPay on X](https://img.shields.io/badge/%40KeylessPay-20252D?style=flat&logo=x&logoColor=white)](https://x.com/KeylessPay)
+<p align="center">
+  <img src="https://img.shields.io/badge/Public%20launch-Early%202027-6741BD?style=flat&amp;labelColor=32264C" alt="Public launch · Early 2027" />
+  <a href="https://keylesspay.io/en/"><img src="https://img.shields.io/badge/Website-31465F?style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQiIHJ5PSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMTgiLz48L3N2Zz4%3D" alt="Website KeylessPay" /></a>
+  <a href="https://x.com/KeylessPay"><img src="https://img.shields.io/badge/%40KeylessPay-20252D?style=flat&amp;logo=x&amp;logoColor=white" alt="KeylessPay on X" /></a>
+</p>
 
-**English** · [Русский](./README.ru.md) · [Українська](./README.uk.md)
+<p align="center">
+  <strong>English</strong> · <a href="./README.ru.md">Русский</a> · <a href="./README.uk.md">Українська</a>
+</p>
 
-# Crypto payments, straight to your wallet
+<h1 align="center">Crypto payments, straight to your wallet</h1>
 
 KeylessPay gives merchants a checkout for crypto payments. Customers pay directly to a wallet the merchant controls. KeylessPay tracks transactions on-chain and keeps the store informed as the payment progresses.
 
@@ -24,10 +32,14 @@ KeylessPay gives merchants a checkout for crypto payments. Customers pay directl
 
 You set up the KeylessPay wallet on your device and keep the private keys and recovery phrase. Every invoice gets a separate address from that wallet, so KeylessPay can match the transfer to the right invoice.
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/payment-flow-en-compact.svg">
-  <img src="./assets/payment-flow-en.svg" alt="The store requests an invoice from KeylessPay. The customer pays an address in the store wallet. KeylessPay tracks the payment on-chain. The store backend checks the status through the API or receives a signed webhook.">
-</picture>
+<h3 align="center">How a payment works</h3>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/payment-flow-en-compact.svg">
+    <img src="./assets/payment-flow-en.svg" alt="The store requests an invoice from KeylessPay. The customer pays an address in the store wallet. KeylessPay tracks the payment on-chain. The store backend checks the status through the API or receives a signed webhook.">
+  </picture>
+</p>
 
 ## Connect your store
 
