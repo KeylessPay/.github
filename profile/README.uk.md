@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Non--custodial-C2410C?style=flat" alt="Non-custodial" />
+  <img src="https://img.shields.io/badge/Non--custodial-FACC15?style=flat" alt="Non-custodial" />
   <img src="https://img.shields.io/badge/%D0%9F%D1%83%D0%B1%D0%BB%D1%96%D1%87%D0%BD%D0%B8%D0%B9%20%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%9F%D0%BE%D1%87%D0%B0%D1%82%D0%BE%D0%BA%202027-6741BD?style=flat&amp;labelColor=32264C" alt="Публічний запуск · Початок 2027" />
   <a href="https://keylesspay.io/uk/"><img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-31465F?style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQiIHJ5PSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMTgiLz48L3N2Zz4%3D" alt="Сайт KeylessPay" /></a>
   <a href="https://x.com/KeylessPay"><img src="https://img.shields.io/badge/%40KeylessPay-20252D?style=flat&amp;logo=x&amp;logoColor=white" alt="KeylessPay on X" /></a>
